@@ -8,5 +8,8 @@ import preact from '@astrojs/preact';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://ricardopasquini.com',
+  redirects: {
+    '/consulting': '/disclosure/',
+  },
   integrations: [mdx(), sitemap(), preact()]
 });
